@@ -15,30 +15,6 @@ TelecomX enfrenta una tasa de cancelación del **26.5%**. Identificar a los clie
 
 ---
 
-## 🗂️ Estructura del Repositorio
-
-```
-telecomx-churn-prediction/
-│
-├── data/
-│   └── telecomx_clean.csv          # Dataset limpio (post Parte 1)
-│
-├── notebooks/
-│   ├── 01_EDA_y_Limpieza.ipynb     # Parte 1: Exploración y limpieza
-│   └── 02_Modelado_Churn.ipynb     # Parte 2: Preprocesamiento y modelos
-│
-├── assets/
-│   ├── confusion_matrix_lr.png
-│   ├── confusion_matrix_rf.png
-│   ├── feature_importance_lr.png
-│   └── feature_importance_rf.png
-│
-├── requirements.txt
-└── README.md
-```
-
----
-
 ## 🔧 Pipeline del Proyecto
 
 ### Fase 1 — Preprocesamiento
@@ -131,9 +107,4 @@ jupyter
 jupyter notebook notebooks/02_Modelado_Churn.ipynb
 ```
 
----
 
-## 👤 Autor
-
-Desarrollado como parte del challenge de Data Science — **TelecomX**  
-Programa de formación: Oracle Next Education + Alura Latam
